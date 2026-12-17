@@ -37,6 +37,11 @@ class Merge(unittest.TestCase):
         s, *_ = self.run_merge([], [ev("Startup Pitch Circuit 9"), ev("Startup Pitch Circuit 10", url="https://luma.com/b")])
         self.assertEqual(len(s), 2)
 
+    def test_longer_title_from_aggregator_is_the_same_event(self):
+        s, *_ = self.run_merge([], [ev("Brand Builders + Founders Mixer", start="17:00"),
+                                    ev("Brand Builders + Founders Mixer, by SuperStuff", url="https://allevents.in/x", source="AllEvents", start="17:30")])
+        self.assertEqual([e["source"] for e in s], ["Luma"])
+
     def test_filters_and_pruning(self):
         s, *_ = self.run_merge([], [ev("Shubham Karoti"), ev("Dubai Property Expo for investors"), ev("Startup Meetup", date="2026-12-10")])
         self.assertEqual(s, [])

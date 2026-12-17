@@ -210,23 +210,6 @@
    "venue": "Binnamangala, Indiranagar"
   },
   {
-   "id": "alfaaz-unfiltered-20261218-ben",
-   "title": "ALFAAZ | UNFILTERED",
-   "city": "Bengaluru",
-   "date": "2026-12-18",
-   "url": "https://luma.com/ebpzx9hl",
-   "source": "Luma",
-   "type": "Networking",
-   "start": "16:00",
-   "end": "21:00",
-   "host": "Sudipta, QUAD AI",
-   "venue": "1st Sector",
-   "price": "Free",
-   "guests": 132,
-   "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-17T18:20:41+05:30"
-  },
-  {
    "id": "e47",
    "access": "Needs approval",
    "city": "Bengaluru",
@@ -1035,20 +1018,6 @@
    "type": "Pitch and demo",
    "url": "https://luma.com/ywzs3j4p",
    "venue": "High Grounds"
-  },
-  {
-   "id": "builders-meetup-invite-only-20261223-mum",
-   "title": "Builders Meetup – Invite Only",
-   "city": "Mumbai",
-   "date": "2026-12-23",
-   "url": "https://www.meetup.com/aws-sbg-at-vidyalankar-institute-of-technology/events/317836493",
-   "source": "Meetup",
-   "type": "AI and builders",
-   "start": "16:00",
-   "host": "AWS SBG at Vidyalankar Institute of Technology",
-   "guests": 6,
-   "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-17T18:20:41+05:30"
   },
   {
    "id": "e15",
@@ -1897,20 +1866,6 @@
    "type": "Pitch and demo",
    "url": "https://allevents.in/mumbai/the-founders-x-investors-pitch-7th-march-mumbai-tickets/80003698186703",
    "venue": "AIC-NMIMS Incubation Centre"
-  },
-  {
-   "id": "business-development-and-entrepreneurship-20270315-ben",
-   "title": "Business Development and Entrepreneurship",
-   "city": "Bengaluru",
-   "date": "2027-03-15",
-   "url": "https://konfhub.com/business-development-and-entrepreneurship-cohort-5",
-   "source": "Techsnap",
-   "type": "Networking",
-   "start": "09:00",
-   "host": "FOUNDATION FOR SCIENCE INNOVATION AND DEVELOPMENT",
-   "venue": "Indian Institute of Science (Bengaluru), CV Raman Road, Bengaluru, Karnataka, India",
-   "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-17T18:20:41+05:30"
   },
   {
    "id": "e35",

@@ -33,9 +33,10 @@ KEEP = re.compile(
 DROP = re.compile(
     r"property|plot expo|real estate|parliament|yoga|\bdance|\bdj\b|pool party|open mic|\bart walk|\bhaat\b|craft|"
     r"poetry|bible|church|stand-?up|comedy|speed dating|singles|school teach|teaching for|\bkids\b|visa |"
-    r"study abroad|wedding|lingerie|intimasia|\bpune\b|online\)|\(online|virtual|webinar",
+    r"study abroad|wedding|lingerie|intimasia|\bpune\b|online\)|\(online|virtual|webinar|invite only|business development|certification|\bcourse\b",
     re.I,
 )
+KEEP_HOST = re.compile(r"venture|capital|\bvc\b|startup|founder", re.I)
 INVESTORS = re.compile(r"investors?|\bvcs?\b|venture capital|\bangels?\b|pitch circuit|fundrais|\bcapital\b", re.I)
 RANK = {"Added by you": 9, "Organiser site": 4, "Luma": 3, "Eventbrite": 3, "Meetup": 3, "AllEvents": 2}
 
@@ -259,16 +260,33 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 
+def minutes(t):
+    return int(t[:2]) * 60 + int(t[3:5])
+
+
 def same(a, b):
-    if a["url"] and clean_url(a["url"]) == clean_url(b.get("url")):
+    if a.get("url") and clean_url(a["url"]) == clean_url(b.get("url")):
         return True
     if a["city"] != b["city"] or a["date"] != b["date"]:
         return False
-    if a.get("start") and b.get("start") and a["start"] != b["start"]:
+    if a.get("start") and b.get("start") and abs(minutes(a["start"]) - minutes(b["start"])) > 60:
         return False
     x, y = norm(a["title"]), norm(b["title"])
     # Same words with different numbers are different events ("Circuit 9" / "Circuit 10").
-    return re.findall(r"\d+", x) == re.findall(r"\d+", y) and SequenceMatcher(None, x, y).ratio() > 0.9
+    if re.findall(r"\d+", x) != re.findall(r"\d+", y):
+        return False
+    short, long = sorted((x, y), key=len)
+    return SequenceMatcher(None, x, y).ratio() > 0.9 or (len(short.split()) >= 4 and long.startswith(short + " "))
+
+
+def dedupe(events):
+    """Drop a weaker source's copy of an event that a stronger source also lists."""
+    out = []
+    for e in sorted(events, key=lambda e: -RANK.get(e.get("source"), 1)):
+        twin = next((o for o in out if same(e, o)), None)
+        if twin is None or RANK.get(e.get("source"), 1) == RANK.get(twin.get("source"), 1):
+            out.append(e)
+    return out
 
 
 def over(e, now=NOW):
@@ -283,7 +301,7 @@ def merge(stored, found, now=NOW):
     for f in found:
         if not f or not f["title"] or over(f, now) or DROP.search(f["title"]):
             continue
-        if not KEEP.search(f"{f['title']} {f.get('host', '')}"):
+        if not KEEP.search(f["title"]) and not KEEP_HOST.search(f.get("host", "")):
             continue
         old = next((e for e in events if same(f, e)), None)
         if old is None:
@@ -308,7 +326,7 @@ def merge(stored, found, now=NOW):
             del old["access"]
         old["lastSeen"] = stamp
         changed += before != {k: v for k, v in old.items() if k != "lastSeen"}
-    kept = [e for e in events if not over(e, now)]
+    kept = dedupe([e for e in events if not over(e, now)])
     kept.sort(key=lambda e: (e["date"], e.get("start") or "99", e["title"]))
     return kept, added, changed, len(events) - len(kept)
 

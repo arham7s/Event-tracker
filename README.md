@@ -16,6 +16,7 @@ A tracker of startup, founder, investor and AI events, gathered from Luma, Event
 - New events are added, and changed dates, venues and prices are corrected.
 - Events are removed two days after they end.
 - If a source can't be read, its stored events stay. The `sources` block in `data/events.json` shows what happened.
+- Eventbrite currently refuses requests from GitHub (HTTP 405), so its new events only arrive when another source lists them.
 
 ## Change things
 
