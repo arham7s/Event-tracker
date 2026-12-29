@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:54:57+05:30",
+ "updated": "2026-12-30T02:39:19+05:30",
  "baseline": "2026-12-16T18:20:00+05:30",
  "sources": {
   "Luma": {
@@ -7,12 +7,13 @@
    "found": 23
   },
   "Eventbrite": {
-   "ok": true,
-   "found": 66
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
   },
   "Meetup": {
    "ok": true,
-   "found": 45
+   "found": 44
   },
   "AllEvents": {
    "ok": true,
@@ -20,23 +21,10 @@
   },
   "Techsnap": {
    "ok": true,
-   "found": 6
+   "found": 3
   }
  },
  "events": [
-  {
-   "id": "musicpreneur-unplugged-artitekt-venture-ecosystem-20261228-ben",
-   "title": "🎵Musicpreneur Unplugged Artitekt Venture Ecosystem",
-   "city": "Bengaluru",
-   "date": "2026-12-28",
-   "url": "https://allevents.in/bangalore/musicpreneur-unplugged-artitekt-venture-ecosystem-tickets/80002478934885",
-   "source": "AllEvents",
-   "type": "Networking",
-   "start": "20:30",
-   "venue": "Indiranagar Social",
-   "firstSeen": "2026-12-25T14:24:01+05:30",
-   "lastSeen": "2026-12-26T01:14:09+05:30"
-  },
   {
    "id": "vibe-coding-hackathon-20261231-mum",
    "title": "Vibe Coding Hackathon",
@@ -48,9 +36,9 @@
    "start": "11:00",
    "host": "AWS SBG at Vidyalankar Polytechnic",
    "venue": "Vidyalankar Polytechnic",
-   "guests": 22,
+   "guests": 24,
    "firstSeen": "2026-12-19T23:48:02+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "let-s-enterprise-business-networking-event-for-fou-20270101-mum",
@@ -77,9 +65,9 @@
    "start": "06:30",
    "host": "Founders Running Club :: Mumbai",
    "venue": "The Library Cafe",
-   "guests": 16,
+   "guests": 17,
    "firstSeen": "2026-12-19T13:16:29+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "end": "08:00"
   },
   {
@@ -92,9 +80,9 @@
    "type": "Networking",
    "start": "07:00",
    "host": "Founders Running Club :: Bangalore",
-   "guests": 11,
+   "guests": 12,
    "firstSeen": "2026-12-26T14:01:39+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "reality-check-pitch-your-idea-to-10-real-people-20270102-ben",
@@ -108,7 +96,7 @@
    "endDate": "2027-01-23",
    "venue": "HSR Layout",
    "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "end": "13:30",
    "host": "AI Garage 🇮🇳",
    "price": "Free",
@@ -146,9 +134,9 @@
    "host": "eChai Ventures",
    "venue": "Dynasty Business Park",
    "price": "Free",
-   "guests": 32,
+   "guests": 46,
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "the-founders-x-investors-pitch-02-dec-banglore-20270102-ben",
@@ -162,7 +150,7 @@
    "start": "15:00",
    "venue": "Fortius Origin",
    "firstSeen": "2026-12-29T05:16:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "bengaluru-startup-meetup-zero-to-founder-20270102-ben",
@@ -177,9 +165,9 @@
    "host": "eChai Ventures",
    "venue": "Founder Startup House Bangalore",
    "price": "Free",
-   "guests": 28,
+   "guests": 47,
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "how-founders-use-ai-bengaluru-hsr-edition-20270102-ben",
@@ -194,9 +182,9 @@
    "host": "eChai Ventures",
    "venue": "UrbanVault HSR Layout 477",
    "price": "Free",
-   "guests": 27,
+   "guests": 40,
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "firstcheq-s-build-with-ai-challenge-entrepreneursh-20270104-mum",
@@ -223,9 +211,9 @@
    "host": "BHIVE STARTUP LABS",
    "venue": "BHIVE Platinum Concorde Whitefield Campus",
    "price": "Free",
-   "guests": 99,
+   "guests": 107,
    "firstSeen": "2026-12-26T01:14:09+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e77",
@@ -234,7 +222,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "CEDAT",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "18:00",
@@ -243,7 +231,7 @@
    "url": "https://luma.com/6t9mz0gh",
    "venue": "IKP EDEN",
    "access": "Needs approval",
-   "guests": 43
+   "guests": 48
   },
   {
    "id": "modal-bangalore-ai-engineering-night-20270106-ben",
@@ -260,7 +248,7 @@
    "price": "Free",
    "access": "Needs approval",
    "firstSeen": "2026-12-19T23:48:02+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e78",
@@ -269,7 +257,7 @@
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "guests": 40,
    "host": "CEDAT",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Luma",
    "start": "18:00",
    "title": "Startup Stories by Bengaluru Founders",
@@ -295,7 +283,7 @@
    "price": "Free",
    "access": "Needs approval",
    "firstSeen": "2026-12-23T14:11:51+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "eminence-founder-s-dinner-20270107-mum",
@@ -327,7 +315,7 @@
    "access": "Needs approval",
    "guests": 85,
    "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e79",
@@ -338,7 +326,7 @@
    "guests": 36,
    "host": "CEDAT",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Meetup",
    "start": "18:00",
@@ -348,11 +336,28 @@
    "venue": "Adda space"
   },
   {
+   "id": "the-robotic-colloquium-20270107-ben",
+   "title": "The Robotic Colloquium",
+   "city": "Bengaluru",
+   "date": "2027-01-07",
+   "url": "https://luma.com/uiox0kbr",
+   "source": "Luma",
+   "type": "AI and builders",
+   "start": "18:30",
+   "end": "20:00",
+   "host": "Jyoti Prabha, Armature AI Labs, Raushan Kumar",
+   "venue": "XP Robotics",
+   "price": "Free",
+   "guests": 108,
+   "firstSeen": "2026-12-30T02:39:19+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30"
+  },
+  {
    "id": "ai-builder-summit-blr-20270108-ben",
    "city": "Bengaluru",
    "date": "2027-01-08",
    "firstSeen": "2026-12-17T15:40:45+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Luma",
    "title": "AI Builder Summit - BLR",
    "type": "AI and builders",
@@ -375,7 +380,7 @@
    "start": "17:30",
    "venue": "Bengaluru",
    "firstSeen": "2026-12-19T13:16:29+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e80",
@@ -386,7 +391,7 @@
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "The Startup Tales",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "18:00",
@@ -406,12 +411,12 @@
    "start": "18:00",
    "venue": "Cortis Medtech Pvt.Ltd",
    "firstSeen": "2026-12-18T00:27:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "end": "20:00",
    "host": "North Bengaluru Startups Meetups",
    "price": "Free",
    "access": "Needs approval",
-   "guests": 21
+   "guests": 30
   },
   {
    "id": "e81",
@@ -433,7 +438,7 @@
    "date": "2027-01-08",
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Meetup",
    "start": "19:00",
    "title": "Side Quest: Bengaluru's Top Founders & Builders, Reverse Network Meet",
@@ -458,7 +463,7 @@
    "price": "Free",
    "access": "Needs approval",
    "firstSeen": "2026-12-24T14:13:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "the-builders-roundtable-s1-e1-20270109-ben",
@@ -475,7 +480,7 @@
    "price": "Paid",
    "guests": 9,
    "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "ai-agents-workshop-run-10-ai-agents-as-a-team-20270109-ben",
@@ -491,9 +496,9 @@
    "venue": "Quad AI School of Technology and Business | Bengaluru",
    "price": "Free",
    "access": "Needs approval",
-   "guests": 142,
+   "guests": 144,
    "firstSeen": "2026-12-24T14:13:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "global-startups-club-l-startup-networking-bengalur-20270109-ben",
@@ -508,21 +513,23 @@
    "venue": "2gethr @ORR",
    "guests": 3,
    "firstSeen": "2026-12-29T05:16:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "global-startups-club-l-startup-networking-bengalur-20270109-ben-2",
    "title": "GLOBAL STARTUPS CLUB l STARTUP NETWORKING BENGALURU | 9 JANUARY 2027",
    "city": "Bengaluru",
    "date": "2027-01-09",
-   "url": "https://www.eventbrite.com/e/global-startups-club-l-startup-networking-bengaluru-9-january-2027-tickets-2008132235574",
-   "source": "Eventbrite",
+   "url": "https://www.meetup.com/global-startups-club-bangalore/events/318004718",
+   "source": "Meetup",
    "type": "Networking",
    "start": "10:30",
    "end": "13:30",
    "venue": "2gethr @ORR",
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30",
+   "host": "Global Startups Club Bangalore",
+   "guests": 1
   },
   {
    "id": "e83",
@@ -532,7 +539,7 @@
    "end": "13:30",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "AI Garage",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "10:30",
@@ -572,7 +579,7 @@
    "access": "Needs approval",
    "guests": 11,
    "firstSeen": "2026-12-22T14:14:42+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "director-s-cut-02-watch-us-break-ai-live-20270109-ben",
@@ -588,9 +595,9 @@
    "venue": "ShopOS",
    "price": "Free",
    "access": "Needs approval",
-   "guests": 38,
+   "guests": 39,
    "firstSeen": "2026-12-24T14:13:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e84",
@@ -618,7 +625,7 @@
    "start": "14:00",
    "venue": "Phoenix paragon plaza",
    "firstSeen": "2026-12-18T00:27:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "founders-investors-xplore-by-cedat-20270109-ben",
@@ -632,9 +639,9 @@
    "start": "15:00",
    "host": "Akash Akku - Nexin of Startups, Communities & Ecosystems",
    "venue": "Kaarya Shared Workspaces",
-   "guests": 9,
+   "guests": 14,
    "firstSeen": "2026-12-17T18:20:41+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "end": "18:00",
    "price": "Free",
    "access": "Needs approval"
@@ -650,9 +657,9 @@
    "start": "16:00",
    "host": "WordPress Mumbai Meetup",
    "venue": "Bluehost",
-   "guests": 13,
+   "guests": 15,
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e17",
@@ -661,7 +668,7 @@
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "guests": 11,
    "host": "Mumbai Startups & Business Meetups",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹499",
    "source": "Meetup",
    "start": "17:00",
@@ -681,7 +688,7 @@
    "start": "17:00",
    "venue": "Varsity by Union Living - PG near NMIMS Mumbai",
    "firstSeen": "2026-12-25T14:24:01+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e11",
@@ -691,7 +698,7 @@
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "guests": 10,
    "host": "Primewise Founders Club",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Meetup",
    "start": "17:00",
    "title": "Primewise Founders Club Networking Event",
@@ -710,7 +717,7 @@
    "start": "17:00",
    "venue": "Varsity by Union Living - PG near NMIMS Mumbai",
    "firstSeen": "2026-12-25T14:24:01+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "startup-showcase-networking-by-ojone-sthaapith-20270109-ben",
@@ -723,7 +730,7 @@
    "start": "18:00",
    "venue": "OJone",
    "firstSeen": "2026-12-28T00:19:27+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "mumbai-claude-coffee-part-2-the-refill-20270110-mum",
@@ -740,7 +747,7 @@
    "price": "Free",
    "access": "Needs approval",
    "firstSeen": "2026-12-29T05:16:13+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e21",
@@ -749,7 +756,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -770,7 +777,7 @@
    "start": "17:00",
    "venue": "Bengaluru",
    "firstSeen": "2026-12-21T14:15:33+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e85",
@@ -779,7 +786,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "CEDAT",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "18:00",
@@ -788,7 +795,7 @@
    "url": "https://luma.com/zegs6ntx",
    "venue": "Adda space",
    "access": "Needs approval",
-   "guests": 5
+   "guests": 7
   },
   {
    "id": "e86",
@@ -815,7 +822,7 @@
    "end": "19:30",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "The Startup Zone",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "16:30",
@@ -831,7 +838,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "CEDAT",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Meetup",
    "start": "18:00",
    "title": "Startup Ecosystem Meetup by CEDAT",
@@ -852,7 +859,7 @@
    "endDate": "2027-01-17",
    "venue": "Mumbai",
    "firstSeen": "2026-12-18T13:33:08+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "open-terminal-bengaluru-pre-hackathon-workshop-qua-20270116-ben",
@@ -867,9 +874,9 @@
    "host": "QUAD AI, Eleccio",
    "venue": "Quad AI School of Technology and Business | Bengaluru",
    "price": "Free",
-   "guests": 343,
+   "guests": 370,
    "firstSeen": "2026-12-25T01:25:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "safl-ai-research-symposium-2027-20270116-ben",
@@ -887,7 +894,7 @@
    "access": "Needs approval",
    "guests": 24,
    "firstSeen": "2026-12-20T13:26:38+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "global-startups-club-startup-networking-thane-2027-20270116-mum",
@@ -903,7 +910,7 @@
    "guests": 1,
    "price": "Paid",
    "firstSeen": "2026-12-25T01:25:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "ai-product-management-meetup-20270116-mum",
@@ -916,9 +923,9 @@
    "start": "11:00",
    "host": "ProductTank Mumbai",
    "venue": "Dynasty Business Park",
-   "guests": 48,
+   "guests": 51,
    "firstSeen": "2026-12-27T14:11:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "startups-meet-20270116-mum",
@@ -930,10 +937,10 @@
    "type": "Networking",
    "start": "11:00",
    "host": "Startups Meetup",
-   "venue": "Starbucks Coffee - Nexus Seawoods",
+   "venue": "Burger King",
    "guests": 10,
    "firstSeen": "2026-12-20T23:45:42+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "startup-day-bhive-the-founders-festival-20270116-ben",
@@ -941,9 +948,9 @@
    "date": "2027-01-16",
    "end": "18:30",
    "firstSeen": "2026-12-17T07:39:59+05:30",
-   "guests": 157,
+   "guests": 166,
    "host": "BHIVE Startup Labs",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "14:00",
@@ -982,7 +989,7 @@
    "access": "Needs approval",
    "guests": 62,
    "firstSeen": "2026-12-19T23:48:02+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "the-founders-x-investors-pitch-17-january-20270117-mum",
@@ -992,7 +999,7 @@
    "firstSeen": "2026-12-16T18:31:34+05:30",
    "host": "The Founders",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -1039,7 +1046,7 @@
    "firstSeen": "2026-12-17T15:40:45+05:30",
    "guests": 4,
    "host": "AIBoomi",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "16:00",
@@ -1075,9 +1082,9 @@
    "venue": "Meta Platforms",
    "price": "Free",
    "access": "Needs approval",
-   "guests": 73,
+   "guests": 74,
    "firstSeen": "2026-12-22T03:30:14+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e47",
@@ -1088,7 +1095,7 @@
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "HIGHTABLE VC",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "18:00",
@@ -1189,7 +1196,7 @@
    "date": "2027-01-23",
    "firstSeen": "2026-12-17T11:40:57+05:30",
    "host": "Elastic",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "10:00",
@@ -1238,7 +1245,7 @@
    "start": "16:00",
    "venue": "Bengaluru",
    "firstSeen": "2026-12-21T14:15:33+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e31",
@@ -1266,7 +1273,7 @@
    "end": "20:00",
    "venue": "J B Nagar",
    "firstSeen": "2026-12-27T00:17:00+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "startup-mixer-mumbai-20270123-mum",
@@ -1289,7 +1296,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -1327,7 +1334,7 @@
    "price": "Free",
    "guests": 104,
    "firstSeen": "2026-12-20T13:26:38+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "access": "Needs approval"
   },
   {
@@ -1336,7 +1343,7 @@
    "date": "2027-01-29",
    "end": "18:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "source": "Luma",
    "start": "09:00",
    "title": "StartupLive Bangalore'27",
@@ -1370,10 +1377,10 @@
    "date": "2027-01-30",
    "end": "18:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
-   "guests": 1108,
+   "guests": 1107,
    "host": "16VC",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "14:00",
@@ -1389,7 +1396,7 @@
    "end": "17:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "host": "Rishi Lingwal, Janhavi Panchal",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "Free",
    "source": "Luma",
    "start": "15:00",
@@ -1452,7 +1459,7 @@
    "start": "09:30",
    "venue": "Aromas Café &amp; Bistro",
    "firstSeen": "2026-12-29T14:54:57+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "camentrepreneurs-mumbai-launch-20270206-mum",
@@ -1469,7 +1476,7 @@
    "price": "Free",
    "access": "Needs approval",
    "firstSeen": "2026-12-25T01:25:07+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30"
+   "lastSeen": "2026-12-30T02:39:19+05:30"
   },
   {
    "id": "e23",
@@ -1478,7 +1485,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -1542,7 +1549,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "investors": true,
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -1599,7 +1606,7 @@
    "end": "20:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
    "investors": true,
-   "lastSeen": "2026-12-29T05:16:13+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹699 to ₹14,999",
    "source": "AllEvents",
    "start": "16:00",
@@ -1631,7 +1638,7 @@
    "date": "2027-03-20",
    "end": "19:00",
    "firstSeen": "2026-12-16T18:15:00+05:30",
-   "lastSeen": "2026-12-29T14:54:57+05:30",
+   "lastSeen": "2026-12-30T02:39:19+05:30",
    "price": "₹3,000 to ₹25,000",
    "source": "AllEvents",
    "start": "09:00",
